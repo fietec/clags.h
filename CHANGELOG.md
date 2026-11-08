@@ -1,6 +1,6 @@
 # Changelog
 
-## [v4.0.0] - 5.11.2026
+## [v4.0.0] - 05.11.2026
 ### Added
 - automatic usage alignment calculation
   - the usage alignment for each config is now calculated in the validation stage

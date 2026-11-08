@@ -7,7 +7,7 @@ A declarative single-header C99 library for parsing and validating command-line 
 - **Flexible CLI syntax**
   - Positional arguments (required and optional)
   - Options with values using `--foo=bar`, `--foo bar`, `-O3` or `-o a.out` syntax
-  - Boolean, counting and config storing flags using `-v` or `--verbose` syntax
+  - Flags using `-v` or `--verbose` syntax
   - Combined short options and flags (`-abcoa.out` -> `-a -b -c -o a.out`)
   - Variadic positional and option arguments
   - Configurable list terminators for variadic arguments
