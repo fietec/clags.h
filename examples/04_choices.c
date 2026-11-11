@@ -13,7 +13,6 @@
 #include <clags.h>
 
 char *input = NULL;
-char *algorithm = NULL;
 char *output = NULL;
 bool warnings = false;
 bool help = false;
