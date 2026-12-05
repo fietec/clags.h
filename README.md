@@ -303,16 +303,22 @@ To integrate with custom allocators (such as arena or pool allocators), override
 #include "clags.h"
 ```
 
-## Known Issues and Planned Features
+## Known Issues and Contribution
 
-In order to not being vendor-locked by github, this project uses the [tatr](https://github.com/tsoding/tatr) task and issue tracker.  
-It stores all tasks as plaintext files in the `tasks` folder.  
-With `tatr` installed you can run queries to e.g. get a list of all the known bugs:
-```
+To avoid tying project planning to a single code hosting service, clags.h uses [`tatr`](https://github.com/tsoding/tatr) for task tracking.
+
+Tasks are stored as plain text files in the `tasks` directory.
+This keeps the complete task history - open bugs, planned features, improvements, and completed work - inside the repository, where it is available on any host.
+Task IDs are mentioned in related commits, making it possible to trace implementation work back to the relevant task.
+
+When you have `tatr` installed, you can list tasks by tag. For example:
+```Text
 tatr ls :bug
 ```
 For more information about `tatr`, see the extensive documentation in their repo's README.
 
-> [!NOTE]
-> `tatr` is currently Linux-only.
-> Until the author adds Windows support, you can use [this fork](https://github.com/fietec/tatr) which includes basic Windows compatibility.
+GitHub Issues and Codeberg Issues are welcome input channels for bugs and feature requests from external contributors.
+Submitted issues and pull requests will be mirrored in the task system so the repository remains the central source of truth.
+
+> [!NOTE] tatr is currently Linux-only.
+> Windows users can use [this fork](https://github.com/fietec/tatr), which provides basic Windows compatibility.
