@@ -320,5 +320,6 @@ For more information about `tatr`, see the extensive documentation in their repo
 GitHub Issues and Codeberg Issues are welcome input channels for bugs and feature requests from external contributors.
 Submitted issues and pull requests will be mirrored in the task system so the repository remains the central source of truth.
 
-> [!NOTE] tatr is currently Linux-only.
+> [!NOTE]
+> `tatr` is currently Linux-only.
 > Windows users can use [this fork](https://github.com/fietec/tatr), which provides basic Windows compatibility.
