@@ -322,4 +322,4 @@ Submitted issues and pull requests will be mirrored in the task system so the re
 
 > [!NOTE]
 > `tatr` is currently Linux-only.
-> Windows users can use [this fork](https://github.com/fietec/tatr), which provides basic Windows compatibility.
+> Windows users can use [this fork](https://github.com/fietec/tatr/tree/windows), which provides basic Windows compatibility.
